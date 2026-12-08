@@ -6,6 +6,7 @@ El diseño sigue los lineamientos de **Material Design 3**: top app bar, primary
 
 ## Funcionalidades
 
+
 - **Panel operacional**: indicadores clave, pistas activas, resumen del aeropuerto y actividad reciente.
 - **Tráfico aéreo**: mapa interactivo (MapLibre GL) con panel lateral de capas y seguimiento de aeronaves provenientes del store de Redux.
 - **Operaciones**: mapa de superficie con capas de pistas, calles de rodaje y plataformas.
